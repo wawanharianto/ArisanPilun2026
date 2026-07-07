@@ -1,0 +1,6 @@
+{
+  "name": "Arisan Negara 8 Besar Piala Dunia 2026",
+  "description": "Aplikasi undian arisan peserta dan negara babak 8 besar Piala Dunia 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
